@@ -1,0 +1,11 @@
+{
+  "name": "Our Diary",
+  "short_name": "Our Diary",
+  "description": "Private two-person messaging and video calling",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080c16",
+  "theme_color": "#090d18",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
